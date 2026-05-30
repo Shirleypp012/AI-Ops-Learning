@@ -11,21 +11,19 @@
 | 序号 | 知识点主题 | Wiki页面入口 |
 | :--- | :--- | :--- |
 | 1 | 什么是AIOps？ | [什么是AIOps？](https://github.com/Shirleypp012/AI-Ops-Learning/wiki/what-is-aiops)
-| 2 | AIOps 核心组件 | [AIOps组件](https://github.com/Shirleypp012/AI-Ops-Learning/wiki/aiops-components)) |
-| 3 | AIOps 工作原理 | [智能运维AIOps是如何工作的？]((https://github.com/Shirleypp012/AI-Ops-Learning/wiki/how-aiops-works)) |
-| 4 | AIOps 实施指南 | [实施智能运维AIOps](https://github.com/Shirleypp012/AIOps-Notes/wiki/实施智能运维AIOps) |
-| 5 | AIOps 工具对比 | [通用vs领域专用AIOps工具](https://github.com/Shirleypp012/AIOps-Notes/wiki/比较与领域无关以及以领域为中心的AIOps工具) |
-| 6 | AIOps 与 DevOps | [AIOps与DevOps](https://github.com/Shirleypp012/AIOps-Notes/wiki/AIOps与DevOps) |
-| 7 | AIOps 典型用例 | [AIOps应用用例](https://github.com/Shirleypp012/AIOps-Notes/wiki/智能运维AIOps用例) |
-| 8 | AIOps 核心优势 | [AIOps的优点](https://github.com/Shirleypp012/AIOps-Notes/wiki/智能运维AIOps的优点) |
+| 2 | AIOps 核心组件 | [AIOps组件](https://github.com/Shirleypp012/AI-Ops-Learning/wiki/aiops-components) |
+| 3 | AIOps 工作原理 | [智能运维AIOps是如何工作的？](https://github.com/Shirleypp012/AI-Ops-Learning/wiki/how-aiops-works) |
+| 4 | AIOps 实施指南 | [实施智能运维AIOps](https://github.com/Shirleypp012/AI-Ops-Learning/wiki/implement%E2%80%90aiops) |
+| 5 | AIOps 工具对比 | [通用vs领域专用AIOps工具](https://github.com/Shirleypp012/AI-Ops-Learning/wiki/tools-comparison) |
+| 6 | AIOps 与 DevOps | [AIOps与DevOps](https://github.com/Shirleypp012/AI-Ops-Learning/wiki/aiops-%E4%B8%8E-devops%E5%85%B3%E7%B3%BB) |
+| 7 | AIOps 典型用例 | [AIOps应用用例](https://github.com/Shirleypp012/AI-Ops-Learning/wiki/AIOps-%E5%85%B8%E5%9E%8B%E5%BA%94%E7%94%A8%E7%94%A8%E4%BE%8B) |
+| 8 | AIOps 核心优势 | [AIOps的优点](https://github.com/Shirleypp012/AI-Ops-Learning/wiki/%E6%99%BA%E8%83%BD%E8%BF%90%E7%BB%B4AIOps%E7%9A%84%E4%BC%98%E7%82%B9) |
 
-> 提示：创建Wiki页面后，可直接替换上方链接中的路径，即可实现跳转。
 
 ---
 
 ## 🎬 配套学习资源
 - IBM官方AIOps文档：[IBM 智能运维AIOps专题](https://www.ibm.com/cn-zh/think/topics/aiops?regionCode=cn&languageCode=zh&cm-history=cn-zh)
-- 学习视频合集：[视频资源汇总](https://github.com/Shirleypp012/AIOps-Notes/wiki/学习视频资源)
 
 ---
 
