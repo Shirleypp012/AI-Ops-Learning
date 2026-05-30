@@ -11,8 +11,8 @@
 | 序号 | 知识点主题 | Wiki页面入口 |
 | :--- | :--- | :--- |
 | 1 | 什么是AIOps？ | [什么是AIOps？](https://github.com/Shirleypp012/AI-Ops-Learning/wiki/what-is-aiops)
-| 2 | AIOps 核心组件 | [AIOps组件](https://github.com/Shirleypp012/AIOps-Notes/wiki/AIOps-组件) |
-| 3 | AIOps 工作原理 | [智能运维AIOps是如何工作的？](https://github.com/Shirleypp012/AIOps-Notes/wiki/智能运维AIOps是如何工作的？) |
+| 2 | AIOps 核心组件 | [AIOps组件](https://github.com/Shirleypp012/AI-Ops-Learning/wiki/aiops-components)) |
+| 3 | AIOps 工作原理 | [智能运维AIOps是如何工作的？]((https://github.com/Shirleypp012/AI-Ops-Learning/wiki/how-aiops-works)) |
 | 4 | AIOps 实施指南 | [实施智能运维AIOps](https://github.com/Shirleypp012/AIOps-Notes/wiki/实施智能运维AIOps) |
 | 5 | AIOps 工具对比 | [通用vs领域专用AIOps工具](https://github.com/Shirleypp012/AIOps-Notes/wiki/比较与领域无关以及以领域为中心的AIOps工具) |
 | 6 | AIOps 与 DevOps | [AIOps与DevOps](https://github.com/Shirleypp012/AIOps-Notes/wiki/AIOps与DevOps) |
